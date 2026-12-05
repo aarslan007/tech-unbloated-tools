@@ -1,0 +1,271 @@
+{
+  "name": "Tech Unbloated — Free Browser Tools",
+  "updated": "2026-12-06",
+  "hub_url": "https://techunbloated.com/tools/",
+  "pages_url": "https://aarslan007.github.io/tech-unbloated-tools/",
+  "source_code": "Proprietary to Tech Unbloated (All rights reserved). This repository is a public catalog only.",
+  "tools": [
+    {
+      "name": "AI Text Cleaner & Invisible Character Remover",
+      "slug": "ai-text-cleaner",
+      "url": "https://techunbloated.com/tools/ai-text-cleaner/",
+      "category": "Text, Email & AI Tools",
+      "type": "tool",
+      "summary": "Inspect and strip invisible Unicode characters (U+202F, ZWSP), em dashes, and Markdown clutter with zero upload.",
+      "runs_locally": true,
+      "no_signup": true
+    },
+    {
+      "name": "Zero-Upload MBOX Viewer",
+      "slug": "mbox-viewer",
+      "url": "https://techunbloated.com/tools/mbox-viewer/",
+      "category": "Text, Email & AI Tools",
+      "type": "tool",
+      "summary": "Stream Google Takeout or Thunderbird .mbox archives locally, search emails, preview sandboxed HTML, and save attachments.",
+      "runs_locally": true,
+      "no_signup": true
+    },
+    {
+      "name": "WebP to PNG Converter",
+      "slug": "webp-to-png",
+      "url": "https://techunbloated.com/tools/webp-to-png/",
+      "category": "Image Converters",
+      "type": "tool",
+      "summary": "Convert WebP images to PNG in your browser. No daily cap, no sign-up, nothing uploaded. Transparency stays intact and no quality is lost.",
+      "runs_locally": true,
+      "no_signup": true
+    },
+    {
+      "name": "WebP to JPG Converter",
+      "slug": "webp-to-jpg",
+      "url": "https://techunbloated.com/tools/webp-to-jpg/",
+      "category": "Image Converters",
+      "type": "tool",
+      "summary": "Convert WebP images to JPG in your browser. No daily cap, no sign-up, nothing uploaded. Pick the quality and fill color for transparent areas.",
+      "runs_locally": true,
+      "no_signup": true
+    },
+    {
+      "name": "PNG to JPG Converter",
+      "slug": "png-to-jpg",
+      "url": "https://techunbloated.com/tools/png-to-jpg/",
+      "category": "Image Converters",
+      "type": "tool",
+      "summary": "Convert PNG images to JPG in your browser and see how much smaller each file gets. No daily cap, no sign-up, nothing uploaded.",
+      "runs_locally": true,
+      "no_signup": true
+    },
+    {
+      "name": "JPG to PNG Converter",
+      "slug": "jpg-to-png",
+      "url": "https://techunbloated.com/tools/jpg-to-png/",
+      "category": "Image Converters",
+      "type": "tool",
+      "summary": "Convert JPG images to PNG in your browser. No daily cap, no sign-up, nothing uploaded. The picture stays the same and stops losing quality on later edits.",
+      "runs_locally": true,
+      "no_signup": true
+    },
+    {
+      "name": "AVIF to JPG Converter",
+      "slug": "avif-to-jpg",
+      "url": "https://techunbloated.com/tools/avif-to-jpg/",
+      "category": "Image Converters",
+      "type": "tool",
+      "summary": "Convert AVIF images to JPG in your browser so they open in any app or upload form. No daily cap, no sign-up, nothing uploaded.",
+      "runs_locally": true,
+      "no_signup": true
+    },
+    {
+      "name": "AVIF to PNG Converter",
+      "slug": "avif-to-png",
+      "url": "https://techunbloated.com/tools/avif-to-png/",
+      "category": "Image Converters",
+      "type": "tool",
+      "summary": "Convert AVIF images to PNG in your browser. Transparency kept, no further quality loss. No daily cap, no sign-up, nothing uploaded.",
+      "runs_locally": true,
+      "no_signup": true
+    },
+    {
+      "name": "PNG to WebP Converter",
+      "slug": "png-to-webp",
+      "url": "https://techunbloated.com/tools/png-to-webp/",
+      "category": "Image Converters",
+      "type": "tool",
+      "summary": "Convert PNG images to WebP in your browser and see the size saved on each file. Lossless or lossy, transparency kept. No sign-up, nothing uploaded.",
+      "runs_locally": true,
+      "no_signup": true
+    },
+    {
+      "name": "JPG to WebP Converter",
+      "slug": "jpg-to-webp",
+      "url": "https://techunbloated.com/tools/jpg-to-webp/",
+      "category": "Image Converters",
+      "type": "tool",
+      "summary": "Convert JPG images to WebP in your browser and see the size saved on each file. Set the quality yourself. No sign-up, nothing uploaded.",
+      "runs_locally": true,
+      "no_signup": true
+    },
+    {
+      "name": "SVG to PNG Converter",
+      "slug": "svg-to-png",
+      "url": "https://techunbloated.com/tools/svg-to-png/",
+      "category": "Image Converters",
+      "type": "tool",
+      "summary": "Convert SVG files to PNG at any size in your browser. Transparent background kept. No daily cap, no sign-up, nothing uploaded.",
+      "runs_locally": true,
+      "no_signup": true
+    },
+    {
+      "name": "SVG to JPG Converter",
+      "slug": "svg-to-jpg",
+      "url": "https://techunbloated.com/tools/svg-to-jpg/",
+      "category": "Image Converters",
+      "type": "tool",
+      "summary": "Convert SVG files to JPG at the size and background color you choose. Runs in your browser. No daily cap, no sign-up, nothing uploaded.",
+      "runs_locally": true,
+      "no_signup": true
+    },
+    {
+      "name": "HEIC to JPG Converter",
+      "slug": "heic-to-jpg",
+      "url": "https://techunbloated.com/tools/heic-to-jpg/",
+      "category": "Image Converters",
+      "type": "tool",
+      "summary": "Convert iPhone HEIC and HEIF photos to JPG in your browser. Display P3 color kept, GPS stripped by default, no daily cap, nothing uploaded.",
+      "runs_locally": true,
+      "no_signup": true
+    },
+    {
+      "name": "HEIC to PNG Converter",
+      "slug": "heic-to-png",
+      "url": "https://techunbloated.com/tools/heic-to-png/",
+      "category": "Image Converters",
+      "type": "tool",
+      "summary": "Convert HEIC and HEIF photos to PNG in your browser. Display P3 color and transparency kept, shrunk with OxiPNG, no daily cap, nothing uploaded.",
+      "runs_locally": true,
+      "no_signup": true
+    },
+    {
+      "name": "JFIF to JPG Converter",
+      "slug": "jfif-to-jpg",
+      "url": "https://techunbloated.com/tools/jfif-to-jpg/",
+      "category": "Image Converters",
+      "type": "tool",
+      "summary": "Turn JFIF files into JPG without re-compressing them. The image data is copied as is. Runs in your browser. No daily cap, nothing uploaded.",
+      "runs_locally": true,
+      "no_signup": true
+    },
+    {
+      "name": "JFIF to PNG Converter",
+      "slug": "jfif-to-png",
+      "url": "https://techunbloated.com/tools/jfif-to-png/",
+      "category": "Image Converters",
+      "type": "tool",
+      "summary": "Convert JFIF files to PNG in your browser, trimmed smaller with OxiPNG. No daily cap, no sign-up, nothing uploaded. No further quality is lost.",
+      "runs_locally": true,
+      "no_signup": true
+    },
+    {
+      "name": "TIFF to JPG Converter",
+      "slug": "tiff-to-jpg",
+      "url": "https://techunbloated.com/tools/tiff-to-jpg/",
+      "category": "Image Converters",
+      "type": "tool",
+      "summary": "Convert TIFF and TIF files to JPG in your browser. Multi-page scans become one JPG per page. No daily cap, no sign-up, nothing uploaded.",
+      "runs_locally": true,
+      "no_signup": true
+    },
+    {
+      "name": "GIF to PNG Converter",
+      "slug": "gif-to-png",
+      "url": "https://techunbloated.com/tools/gif-to-png/",
+      "category": "Image Converters",
+      "type": "tool",
+      "summary": "Convert a GIF to PNG in your browser. Save the first frame or every frame as numbered PNG files. No daily cap, no sign-up, nothing uploaded.",
+      "runs_locally": true,
+      "no_signup": true
+    },
+    {
+      "name": "WebP to GIF Converter",
+      "slug": "webp-to-gif",
+      "url": "https://techunbloated.com/tools/webp-to-gif/",
+      "category": "Image Converters",
+      "type": "tool",
+      "summary": "Convert animated WebP files to GIF in your browser. Keeps the frames and their timing, up to 300 frames. No daily cap, no sign-up, nothing uploaded.",
+      "runs_locally": true,
+      "no_signup": true
+    },
+    {
+      "name": "PNG to ICO Converter",
+      "slug": "png-to-ico",
+      "url": "https://techunbloated.com/tools/png-to-ico/",
+      "category": "Image Converters",
+      "type": "tool",
+      "summary": "Turn a PNG into an ICO file with the sizes you pick, from 16 to 256 pixels, in one file. Runs in your browser. No sign-up, nothing uploaded.",
+      "runs_locally": true,
+      "no_signup": true
+    },
+    {
+      "name": "Compress an Image to an Exact KB Size",
+      "slug": "compress-image-to-kb",
+      "url": "https://techunbloated.com/tools/compress-image-to-kb/",
+      "category": "Photo & Privacy Tools",
+      "type": "tool",
+      "summary": "Compress a photo to the exact KB size a form asks for. No upload, no sign-up, no watermark: the image stays in your browser.",
+      "runs_locally": true,
+      "no_signup": true
+    },
+    {
+      "name": "Remove Metadata From a Photo",
+      "slug": "remove-photo-metadata",
+      "url": "https://techunbloated.com/tools/remove-photo-metadata/",
+      "category": "Photo & Privacy Tools",
+      "type": "tool",
+      "summary": "See what your photo reveals, including location, then strip EXIF, GPS, and hidden thumbnails locally. Everything runs in your browser.",
+      "runs_locally": true,
+      "no_signup": true
+    },
+    {
+      "name": "Monitor & Screen Size Comparison",
+      "slug": "monitor-size-comparison",
+      "url": "https://techunbloated.com/tools/monitor-size-comparison/",
+      "category": "Hardware & Calculators",
+      "type": "tool",
+      "summary": "Compare monitors, ultrawides, laptops, and TVs to exact physical scale with dual layouts, portrait rotation, PPI, and macOS scaling.",
+      "runs_locally": true,
+      "no_signup": true
+    },
+    {
+      "name": "KB to MB Converter",
+      "slug": "kb-to-mb-converter",
+      "url": "https://techunbloated.com/tools/kb-to-mb-converter/",
+      "category": "Hardware & Calculators",
+      "type": "tool",
+      "summary": "Convert KB, MB, and GB with both the 1,000 and 1,024 answers side by side, plus which system your device uses.",
+      "runs_locally": true,
+      "no_signup": true
+    }
+  ],
+  "guides": [
+    {
+      "name": "Best AI Subscription (2026)",
+      "slug": "best-ai-subscription",
+      "url": "https://techunbloated.com/tools/best-ai-subscription/",
+      "category": "AI Guides",
+      "type": "guide",
+      "summary": "227 plans from 66 tools compared by use (chat, coding, agents, images, video, music, and voice), with prices checked against vendor pages.",
+      "runs_locally": true,
+      "no_signup": true
+    },
+    {
+      "name": "Best AI Coding Plans (2026)",
+      "slug": "best-coding-plan",
+      "url": "https://techunbloated.com/tools/best-coding-plan/",
+      "category": "AI Guides",
+      "type": "guide",
+      "summary": "84 AI coding plans compared and ranked across editor, terminal, chat, and heavy frontier workloads.",
+      "runs_locally": true,
+      "no_signup": true
+    }
+  ]
+}
