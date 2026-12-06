@@ -206,10 +206,20 @@
       "no_signup": true
     },
     {
+      "name": "Zero-Upload Video Frame Extractor",
+      "slug": "extract-frames-from-video",
+      "url": "https://techunbloated.com/tools/extract-frames-from-video/",
+      "category": "Photo, Video & Privacy Tools",
+      "type": "tool",
+      "summary": "Extract full-resolution PNG, JPG, or WebP frames from MP4, WebM, or MOV videos locally or export a burst ZIP.",
+      "runs_locally": true,
+      "no_signup": true
+    },
+    {
       "name": "Compress an Image to an Exact KB Size",
       "slug": "compress-image-to-kb",
       "url": "https://techunbloated.com/tools/compress-image-to-kb/",
-      "category": "Photo & Privacy Tools",
+      "category": "Photo, Video & Privacy Tools",
       "type": "tool",
       "summary": "Compress a photo to the exact KB size a form asks for. No upload, no sign-up, no watermark: the image stays in your browser.",
       "runs_locally": true,
@@ -219,9 +229,19 @@
       "name": "Remove Metadata From a Photo",
       "slug": "remove-photo-metadata",
       "url": "https://techunbloated.com/tools/remove-photo-metadata/",
-      "category": "Photo & Privacy Tools",
+      "category": "Photo, Video & Privacy Tools",
       "type": "tool",
       "summary": "See what your photo reveals, including location, then strip EXIF, GPS, and hidden thumbnails locally. Everything runs in your browser.",
+      "runs_locally": true,
+      "no_signup": true
+    },
+    {
+      "name": "Windows Battery Report Analyzer",
+      "slug": "battery-report-analyzer",
+      "url": "https://techunbloated.com/tools/battery-report-analyzer/",
+      "category": "Hardware & Calculators",
+      "type": "tool",
+      "summary": "Drop your Windows powercfg battery-report.html file to inspect wear %, capacity history, Modern Standby drain, and a keep or replace verdict.",
       "runs_locally": true,
       "no_signup": true
     },
